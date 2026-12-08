@@ -10,6 +10,11 @@ theme:
 markdown_extensions:
 - attr_list
 - md_in_html
+- pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
 
 nav:
   - Home: index.md
@@ -30,3 +35,4 @@ nav:
         - Features & Environment: projects/karaoke-machine/project/features-and-api.md
         - Tooling Configuration: projects/karaoke-machine/project/tooling-config.md
         - Workflow, Backlog & Sprints: projects/karaoke-machine/project/workflow-sprints.md
+    - To Do App (PPSI): ppsi/index.md
