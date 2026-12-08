@@ -1,0 +1,1265 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../tooling-config/">
+      
+      
+        <link rel="next" href="../../../../ppsi/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Workflow, Backlog & Sprints - Portfolio & Technical Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#przebieg-tworzenia-aplikacji-karaoke-machine" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../.." title="Portfolio &amp; Technical Documentation" class="md-header__button md-logo" aria-label="Portfolio & Technical Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Portfolio & Technical Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Workflow, Backlog & Sprints
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../.." title="Portfolio &amp; Technical Documentation" class="md-nav__button md-logo" aria-label="Portfolio & Technical Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Portfolio & Technical Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../ppsi/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projects
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Projects
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Karaoke Machine
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_1" id="__nav_2_1_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Karaoke Machine
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1_2" id="__nav_2_1_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Product Documentation
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_1_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Product Documentation
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product/api-docs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API Documentation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product/setup-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setup & Installation Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product/environment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Environment Description
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product/prd/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Product Requirements Document (PRD)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product/api-specification/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Specification & API Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product/diagrams-and-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Diagrams & Relations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2_1_3" id="__nav_2_1_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Project Management Docs
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_1_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_1_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Project Management Docs
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../backlog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Backlog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../estimation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Estimation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../retrospective-05-12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Retrospective (05.12)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features-and-api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Features & Environment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tooling-config/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tooling Configuration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workflow, Backlog & Sprints
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workflow, Backlog & Sprints
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-i-poczatkowe-zaozenia-dot-projektu-13-09" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień I - Początkowe założenia dot. projektu (13-09)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-ii-mvp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień II - MVP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-iii-dalsze-dziaania-rozwojowe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień III - Dalsze działania rozwojowe
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-iv-przestoj" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień IV - Przestój
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-v-dalsze-dziaania" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień V - Dalsze działania
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-vi-backend-prawie-na-wykonczeniu-integracja-frontendu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień VI - Backend prawie na wykończeniu, integracja Frontendu
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-vii-front-niezintegrowany-2411-3011" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień VII - front NIEzintegrowany (24.11 - 30.11)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-viii-ix-kluczowe-zmiany-w-projekcie-0112-1212" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień VIII-IX - Kluczowe zmiany w projekcie (01.12 - 12.12)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-xi-2212-271225-aktualizacja-frontendu-i-bazy-danych" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień XI (22.12 - 27.12.25) - Aktualizacja frontendu i bazy danych
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-xii-0101-04012026-finalizacja-i-debugging" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień XII (01.01 - 04.01.2026) - Finalizacja i Debugging
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-i-poczatkowe-zaozenia-dot-projektu-13-09" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień I - Początkowe założenia dot. projektu (13-09)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-ii-mvp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień II - MVP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-iii-dalsze-dziaania-rozwojowe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień III - Dalsze działania rozwojowe
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-iv-przestoj" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień IV - Przestój
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-v-dalsze-dziaania" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień V - Dalsze działania
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-vi-backend-prawie-na-wykonczeniu-integracja-frontendu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień VI - Backend prawie na wykończeniu, integracja Frontendu
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-vii-front-niezintegrowany-2411-3011" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień VII - front NIEzintegrowany (24.11 - 30.11)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-viii-ix-kluczowe-zmiany-w-projekcie-0112-1212" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień VIII-IX - Kluczowe zmiany w projekcie (01.12 - 12.12)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-xi-2212-271225-aktualizacja-frontendu-i-bazy-danych" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień XI (22.12 - 27.12.25) - Aktualizacja frontendu i bazy danych
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tydzien-xii-0101-04012026-finalizacja-i-debugging" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tydzień XII (01.01 - 04.01.2026) - Finalizacja i Debugging
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="przebieg-tworzenia-aplikacji-karaoke-machine"><strong>Przebieg tworzenia aplikacji karaoke - machine</strong></h1>
+<p><strong>Autorzy:</strong> Roksana Żyłka, Kamil Kubrak, Mikołaj Wołoszyn, Kamil Ziemiański, Marcin Szuszko</p>
+<h3 id="tydzien-i-poczatkowe-zaozenia-dot-projektu-13-09"><strong>Tydzień I - Początkowe założenia dot. projektu (13-09)</strong></h3>
+<p>10.09.25 - Nasz zespół ustalił wstępne założenia: Ze względu na to, że Ja i Kamil Kubrak tworzyliśmy już zespół w poprzednim półroczu, pozostaliśmy przy dotychczasowych metodach i językach programowania, tj. Vue - frontend i Spring - backend. Używane HTML i Java. Nasz zespół w tym półroczu poszerzył się o 2 osoby: Kamila Ziemiańskiego oraz Marcina Szuszko. Programowali oni w php i laravel.</p>
+<p>Jednak doszliśmy do konkluzji, że łatwiej będzie 3 osobom wprowadzić w nowy język 2 osoby, niż na odwrót. Tak więc Kamil Ziemiański przyjął rolę frontendowca pod okiem Mikołaja Wołoszyna, natomiast Marcin Suszko - backendowca, pod moim okiem.</p>
+<h3 id="tydzien-ii-mvp"><strong>Tydzień II - MVP</strong></h3>
+<p>Jako lider grupy stworzyłam plan działania, podział obowiązków i dodałam do istniejącego repozytorium na github. Jako zespół spotykaliśmy się online na messenger i omawialiśmy kolejne etapy projektu. Ustaliliśmy, że Ja robię logikę logowania, i logikę dot klasy User. wzorując się na plikach stworzonych przeze mnie Marcin stworzył encję i logikę dot. Piosenki. Mikołaj Wołoszyn odpowiedzialny był za tworzenie widoków w Vue, natomiast Kamil Ziemiański - kontrolerów.</p>
+<h3 id="tydzien-iii-dalsze-dziaania-rozwojowe"><strong>Tydzień III - Dalsze działania rozwojowe</strong></h3>
+<p>Kolejny tydzień poświęcony był rozwojowi aplikacji i wdrażaniu Marcina i Kamila w środowisko programistyczne. Kamil Kubrak odpowiedzialny był za testy których nie zrobił, bo mu się zepsuł intelIIJ - testy oficjalnie rozpoczęły się V tygodnia. Na tym etapie logika logowania i autoryzacji stworzona przeze mnie jest już gotowa i przetestowana przeze mnie przed aplikację Postman. Mamy też stronę Widok logowania i Rejestracji w Vue - na tym etapie niezintegrowany z backendem.</p>
+<h3 id="tydzien-iv-przestoj"><strong>Tydzień IV - Przestój</strong></h3>
+<p>W związku z wyjazdem Kamila i Mikołaja, mieliśmy jeden tydzień postoju. Marcin Stworzył w tym czasie logikę wyszukiwania i dodawania sugestii. Utworzył także nowe kontrolery, dto i serwisy a całość poszła mu bardzo sprawnie i niemalże bezbłędnie. Natknęliśmy się na kluczowy problem - odmowę dostępu: Błąd wystąpił z mojej winy, ponieważ zapomniałam dodać do klasy konfiguracyjnej SecurityConfig nowych endpointów, a Marcin powielił mój błąd. Pozbyliśmy się go jednak, a ja zrobiłam testy żeby upewnić się, że metody POST i GET działają poprawnie. Sprawdzałam również frontend w przeglądarce, bo zaczął wyrzucać błędy. Okazało się, że wystapił problem z axios którego przyczyną było błędne zainicjowanie pola przez frontendowców, które było niespójne z naszym backendem.</p>
+<h3 id="tydzien-v-dalsze-dziaania"><strong>Tydzień V - Dalsze działania</strong></h3>
+<h3 id="tydzien-vi-backend-prawie-na-wykonczeniu-integracja-frontendu"><strong>Tydzień VI - Backend prawie na wykończeniu, integracja Frontendu</strong></h3>
+<p>Mikołaj Wołoszyn i Kamil Ziemiański zintegrowali stronę rejestracji, logowania i dashboard z Backendem. Strona teraz poprawnie wyświetla zalogowanego usera, jego rolę oraz rekordy z bazy. Wystawiłam nowe API api/admin oraz endpointy dot. zarządzania użytkownikami, piosenkami i requestami. Dodałam także wymagane metody do SongService i UserService i dokonałam poprawek dot. Zabezpieczeń (powracający błąd 403 - Forbidden przy testach w Postman był wynikiem warunku hasRole(ADMIN). Po zmianie na HasAuthority(ROLE_ADMIN) problem zniknął. Na spotkaniu w piątek 21.11 ustaliliśmy, że kolejnym krokiem będzie zbudowanie przez frontendowców widoku panelu admina, komponentów dot. zarządzania requestami, użytkownikami itp i integrację z backendem.</p>
+<h3 id="tydzien-vii-front-niezintegrowany-2411-3011"><strong>Tydzień VII - front NIEzintegrowany (24.11 - 30.11)</strong></h3>
+<p>Projekt stoi w miejscu - Mikołaj Wołoszyn i Kamil Ziemiański nadal pracują nad integracją frontendu. Rozpoczęłam pracę nad dokumentacją.</p>
+<h3 id="tydzien-viii-ix-kluczowe-zmiany-w-projekcie-0112-1212"><strong>Tydzień VIII-IX - Kluczowe zmiany w projekcie (01.12 - 12.12)</strong></h3>
+<p>Mikołaj Wołoszyn I Kamil Ziemiański dostarczyli kod, który pokazuje poprawnie działający Panel Admina, oraz wyświetlanie tekstu piosenki. Na dzień 5.12 obie te rzeczy wymagają dopracowania. Doszliśmy również do wniosku, że należy dostosować backend pod listę “ulubionych” - ponieważ w bazie nie mamy takiej tabelki, ani relacji.</p>
+<p>Zespół wykonał pierwszą sesję retrospekcji i event stormingu. Rozdzieliliśmy podział obowiązków: Mikołaj i Kamil dopracowują frontend, Ja(Roksana) Wykonuje poprawki na backendzie i rozpoczynam wdrażanie logowania przez google, facebook. Marcin Szuszko poprawia logikę wyświetlania tekstu na backendzie. Ustaliliśmy również, że ja zrobię diagramy UML, Marcin ERD.</p>
+<p>Kłopoty które napotkałam na swojej drodze to pętle Beanów, które potrzebowały innego Beana który był w tej samej klasie, która potrzebowała Beana nr 1 i tak w kółko - rozwiązaniem było rozdzielenie metody na dwie klasy.</p>
+<h3 id="tydzien-xi-2212-271225-aktualizacja-frontendu-i-bazy-danych"><strong>Tydzień XI (22.12 - 27.12.25) - Aktualizacja frontendu i bazy danych</strong></h3>
+<p>Mikołaj Wołoszyn naniósł poprawki zarówno na frontendzie jak i backendzie co wywołało kilka niezgodności, ale poprawiono to w przerwie świątecznej. Zauważył i poprawił również pętlę która wywoływała się z mojej winy. Na dzień 4.01.2026 mamy już dobrze funkcjonującą aplikację - dzięki zmianom mikołaja aplikacja jest poprawnie zintegrowana z backendem.</p>
+<p>Kluczowe zmiany: należało podjąć decyzję jak aplikacja ma wykonywać operacje na danych - do tej pory pobierała dane z bazy lokalnej, należało rozbudować ją tak aby pobierała dane z Youtube, a to wymagało decyzji, czy zostawić istniejące metody, czy usunąć je i wprowadzić nowe czy jeszcze coś innego. Ja byłam osobą odpowiedzialną za operacje na danych oraz zabezpieczeniach więc podjęłam decyzję o zostawieniu metod które operują na danych lokalnych i wprowadzeniu nowych metod i endpointów które operować będą na zewnętrznych linkach.</p>
+<p><strong>Dodatkowe aspekty techniczne rozwiązane w tym tygodniu:</strong></p>
+<ul>
+<li><strong>Integracja YouTube API:</strong> Wprowadzono endpointy <code>search-online</code> oraz <code>like</code>, umożliwiając dynamiczne budowanie bazy piosenek.  </li>
+<li><strong>Stabilizacja JWT:</strong> Rozwiązano problemy z wygasającymi tokenami (Error 401) poprzez ujednolicenie klucza Secret Key i konfigurację czasu wygaśnięcia w <code>application.properties</code>.  </li>
+<li><strong>Synchronizacja SQL:</strong> Naprawiono błąd <code>Unknown column 'thumbnail_url'</code>, który wystąpił po dodaniu nowych pól do klasy Song bez aktualizacji schematu bazy MySQL.</li>
+</ul>
+<h3 id="tydzien-xii-0101-04012026-finalizacja-i-debugging"><strong>Tydzień XII (01.01 - 04.01.2026) - Finalizacja i Debugging</strong></h3>
+<p>Ostatni tydzień poświęcony był na usuwanie błędów blokujących komunikację Frontend-Backend.</p>
+<ul>
+<li><strong>Rozwiązanie błędów CORS:</strong> Skonfigurowano <code>SecurityConfig</code>, aby akceptował żądania z portów <code>5173</code> i <code>5175</code>, co odblokowało proces logowania w przeglądarce.  </li>
+<li><strong>Naprawa autoryzacji profilu:</strong> Wykryto przyczynę błędu 401 przy próbie pobrania danych przez <code>/api/users/me</code> – problemem był brak przesyłania nagłówka <code>Authorization</code> przez frontend zaraz po logowaniu.  </li>
+<li><strong>Wynik końcowy:</strong> Aplikacja poprawnie obsługuje pełny przepływ: logowanie -&gt; wyszukiwanie YouTube -&gt; polubienie piosenki -&gt; wyświetlenie piosenki w profilu użytkownika.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": ["navigation.indexes", "navigation.sections"], "search": "../../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
