@@ -7,6 +7,9 @@ theme:
   features:
     - navigation.indexes
     - navigation.sections
+markdown_extensions:
+- attr_list
+- md_in_html
 
 nav:
   - Home: index.md
