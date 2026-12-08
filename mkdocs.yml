@@ -11,17 +11,19 @@ theme:
 nav:
   - Home: index.md
   - Projects:
-      - Karaoke Machine:
-          - Product Documentation:
-              - API Documentation: projects/zaliczenie/dokumentacja produktowa/karaoke - machine_ dokumentacj API.md
-              - Setup & Installation Guide: projects/zaliczenie/dokumentacja produktowa/karaoke machine - instrukcja uruchomienia projektu.md
-              - Environment Description: projects/zaliczenie/dokumentacja produktowa/karaoke machine - Opis środowiska.md
-              - Product Requirements Document (PRD): projects/zaliczenie/dokumentacja produktowa/karaoke machine - Product Requirements Document (PRD).md
-              - Specification & API Guide: projects/zaliczenie/dokumentacja produktowa/karaoke mechine - specyfikacja i przewodnik po API.md
-          - Project Management Docs:
-              - Backlog: projects/zaliczenie/dokumentacja projektowa/backlog.md
-              - Estimation: projects/zaliczenie/dokumentacja projektowa/estymata.md
-              - Retrospective (05.12): projects/zaliczenie/dokumentacja projektowa/karaoke machine - retrospekcja 05.12.md
-              - Features & Environment: projects/zaliczenie/dokumentacja projektowa/karaoke-machine_ _ funkcjonalnosci _ środowisko.md
-              - Tooling Configuration: projects/zaliczenie/dokumentacja projektowa/karaoke-machine_konfiguracja_narzedzi.md
-              - Workflow, Backlog & Sprints: projects/zaliczenie/dokumentacja projektowa/zadanieC - przebieg-backlog-sprinty.md
+    - Karaoke Machine:
+      - projects/karaoke-machine/index.md
+      - Product Documentation:
+        - API Documentation: projects/karaoke-machine/product/api-docs.md
+        - Setup & Installation Guide: projects/karaoke-machine/product/setup-guide.md
+        - Environment Description: projects/karaoke-machine/product/environment.md
+        - Product Requirements Document (PRD): projects/karaoke-machine/product/prd.md
+        - Specification & API Guide: projects/karaoke-machine/product/api-specification.md
+        - Diagrams & Relations: projects/karaoke-machine/product/diagrams-and-relations.md
+      - Project Management Docs:
+        - Backlog: projects/karaoke-machine/project/backlog.md
+        - Estimation: projects/karaoke-machine/project/estimation.md
+        - Retrospective (05.12): projects/karaoke-machine/project/retrospective-05-12.md
+        - Features & Environment: projects/karaoke-machine/project/features-and-api.md
+        - Tooling Configuration: projects/karaoke-machine/project/tooling-config.md
+        - Workflow, Backlog & Sprints: projects/karaoke-machine/project/workflow-sprints.md
